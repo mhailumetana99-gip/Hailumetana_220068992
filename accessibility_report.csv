@@ -1,0 +1,36 @@
+NAME,SOURCE,X_COORD,Y_COORD,SSS,dist_km,nearest_facility,access_level
+Enyana,Geological survey,17.42049,-17.58219,0.0,12.329,Ekoka Clinic,Poor
+Onuno,Geological survey,15.99842,-17.51147,0.0,3.576,Okatope Clinic,Good
+Edundja,north-central profile,16.00194,-17.41972,0.0,0.091,Edundja Clinic,Good
+Ekoka,north-central profile,17.39722,-17.67889,0.0,1.516,Ekoka Clinic,Good
+Epembe,north-central profile,16.45111,-17.78111,0.0,0.033,Epembe Clinic,Good
+Epinga,north-central profile,16.43333,-17.40444,0.0,0.89,Epinga Clinic,Good
+Ohalushu,north-central profile,15.87833,-17.64167,0.0,0.092,Ohalushu Clinic,Good
+Ohaukelo,north-central profile,16.10944,-17.59417,0.0,0.063,Ohaukelo Clinic,Good
+Okambembe,north-central profile,15.59667,-17.50778,0.0,4.126,Omungwelume Clinic,Good
+Okatope,north-central profile,15.95694,-17.51694,0.0,0.922,Okatope Clinic,Good
+Olukula,north-central profile,17.50783,-17.46267,0.0,0.178,Olukula Clinic,Good
+Omundaungilo,north-central profile,16.705,-17.42778,0.0,0.093,Omundaungilo Clinic,Good
+Onambutu,north-central profile,16.29444,-17.63694,0.0,0.066,Onambutu Clinic,Good
+Onamukulo,north-central profile,16.06556,-17.68861,0.0,0.075,Onamukulo Clinic,Good
+Onangolo,north-central profile,16.50694,-17.55528,0.0,0.038,Onangolo Clinic,Good
+Onekwaya,north-central profile,15.86861,-17.59333,0.0,0.013,Onekwaya Clinic,Good
+Ongha,north-central profile,15.92333,-17.64361,0.0,0.107,Ongha Health Center,Good
+Ongulayanetanga,north-central profile,16.13972,-17.72056,0.0,0.015,Ongula yaNetanga Clinic,Good
+Oshandi,north-central profile,16.19361,-17.45278,0.0,0.083,Oshandi Clinic,Good
+Oshikunde,north-central profile,16.75045,-17.56846,0.0,0.434,Oshikunde Clinic,Good
+Epalala,north-central profile,15.95917,-17.67139,0.0,4.944,Ongha Health Center,Good
+Ohaingu,north-central profile,15.79028,-17.45806,0.0,1.181,Eudafano Clinic,Good
+Ohangwena,north-central profile,15.92139,-17.49389,0.0,3.096,Ohangwena Clinic,Good
+Omungwelume,north-central profile,15.62944,-17.50056,0.0,0.749,Omungwelume Clinic,Good
+Ongenga,north-central profile,15.66944,-17.45111,0.0,0.589,Ongenga Clinic,Good
+Endola,north-central profile,15.73971,-17.60844,0.0,1.03,Endola Clinic,Good
+Oshikango,north-central profile,15.89369,-17.39637,0.0,0.333,Omagano Voluntary Counselling and Testing Hea,Good
+Eenhana,north-central profile,16.33529,-17.48157,0.0,0.398,Eenhana New Start Centre,Good
+Engela,north-central profile,15.86497,-17.44415,0.0,0.599,Engela Clinic,Good
+Ondobe,north-central profile,16.05708,-17.52009,0.0,0.073,Ondobe Clinic,Good
+Okongo,north-central profile,17.22163,-17.57967,0.0,0.546,Okongo District Hospital,Good
+Omafo,north-central profile,15.88111,-17.44722,0.0,1.504,Engela District Hospital,Good
+Omulunga,education facilities shapefile,16.44139,-17.90111,0.0,13.352,Epembe Clinic,Poor
+Elundu,Roads Authority CD,16.56037,-17.47536,0.0,10.476,Onangolo Clinic,Poor
+Uukango,Roads Authority CD,16.36197,-17.72655,0.0,11.195,Epembe Clinic,Poor
